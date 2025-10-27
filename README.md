@@ -1,3 +1,6 @@
+Name-Alu Lokon
+Email-lokonallu444@gmail.com
+
 🧠 AI Voice Assistant – "Pili"
 
 An intelligent personal assistant built using Python that listens to voice commands and performs various tasks like opening applications, searching the web, playing music, responding to user queries, and more — just like Siri or Alexa!
